@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover premium car rentals with Velox Rentals. Find your perfect drive.">
+  <title>VELOX RENTALS | Drive Beyond Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#" class="logo">VELOX<span>.</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#fleet">Our fleet</a>
+      <a href="#about">About us</a>
+    </nav>
+    <a href="#fleet" class="nav-button">Explore cars ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> PREMIUM CAR RENTALS</div>
+        <h1>Drive beyond<br>the <span>ordinary.</span></h1>
+        <p>Discover the freedom of the road with a collection of exceptional vehicles. Your next journey starts here.</p>
+        <div class="hero-actions">
+          <a href="#fleet" class="primary-button">Explore our fleet ↗</a>
+          <a href="#about" class="secondary-button">Discover Velox</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>25+</strong><small>Premium vehicles</small></div>
+          <div><strong>24/7</strong><small>Customer support</small></div>
+          <div><strong>5★</strong><small>Service focused</small></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="image-overlay"></div>
+        <div class="floating-card">
+          <span>FEATURED VEHICLE</span>
+          <strong>Mercedes-Benz G63</strong>
+          <small>Experience something extraordinary.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="fleet section" id="fleet">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow"><span></span> THE COLLECTION</div>
+          <h2>Find your <span>perfect drive.</span></h2>
+          <p>Carefully selected vehicles for every occasion.</p>
+        </div>
+        <div class="filters">
+          <button class="filter active" data-category="all">All cars</button>
+          <button class="filter" data-category="luxury">Luxury</button>
+          <button class="filter" data-category="sport">Sport</button>
+          <button class="filter" data-category="suv">SUV</button>
+        </div>
+      </div>
+
+      <div class="car-grid" id="carGrid"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-image"></div>
+      <div class="about-content">
+        <div class="eyebrow"><span></span> THE VELOX EXPERIENCE</div>
+        <h2>More than a rental.<br><span>A better journey.</span></h2>
+        <p>We believe every journey deserves an exceptional vehicle. From city escapes to unforgettable road trips, we're here to make every mile count.</p>
+        <div class="feature"><span>01</span><div><strong>Premium selection</strong><small>Vehicles selected for comfort and performance.</small></div></div>
+        <div class="feature"><span>02</span><div><strong>Simple reservations</strong><small>A straightforward booking experience.</small></div></div>
+        <div class="feature"><span>03</span><div><strong>Personal service</strong><small>Support whenever you need assistance.</small></div></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="eyebrow"><span></span> YOUR NEXT JOURNEY</div>
+      <h2>Ready to take<br>the <span>driver's seat?</span></h2>
+      <a href="#fleet" class="primary-button">Browse the collection ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">VELOX<span>.</span></a>
+    <p>© 2026 VELOX RENTALS. DEMONSTRATION WEBSITE.</p>
+    <a href="mailto:hello@example.com">Contact us</a>
+  </footer>
+
+  <div class="modal" id="bookingModal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal" aria-label="Close">×</button>
+      <div class="eyebrow"><span></span> RESERVATION REQUEST</div>
+      <h2>Book your <span>drive.</span></h2>
+      <p id="selectedCar">Selected vehicle</p>
+      <form id="bookingForm">
+        <label>Your full name<input name="name" required placeholder="John Smith"></label>
+        <label>Email address<input name="email" type="email" required placeholder="john@example.com"></label>
+        <label>Pick-up date<input name="date" type="date" required></label>
+        <label>Rental duration<select name="duration"><option>1 day</option><option>2 days</option><option>3 days</option><option>1 week</option></select></label>
+        <button class="primary-button full-button" type="submit">Send reservation request ↗</button>
+      </form>
+      <small class="demo-note">Demo only. This form does not make a real reservation.</small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
